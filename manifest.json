@@ -1,0 +1,66 @@
+{
+ "updated": "2026-12-06T13:48:40.771Z",
+ "complete": true,
+ "sections": {
+  "enashid": {
+   "file": "sv-enashid.json",
+   "count": 4167,
+   "hash": "647515327cf9"
+  },
+  "mohadrat": {
+   "file": "sv-mohadrat.json",
+   "count": 92994,
+   "hash": "79df9f3a0893"
+  },
+  "quran": {
+   "file": "sv-quran.json",
+   "count": 18920,
+   "hash": "b85d879cd87d"
+  },
+  "letmiat": {
+   "file": "sv-letmiat.json",
+   "count": 35523,
+   "hash": "db0d933aeb92"
+  },
+  "afrah": {
+   "file": "sv-afrah.json",
+   "count": 5963,
+   "hash": "d861f27537e8"
+  },
+  "hawza": {
+   "file": "sv-hawza.json",
+   "count": 88959,
+   "hash": "3c555302c26f"
+  },
+  "ed3ie": {
+   "file": "sv-ed3ie.json",
+   "count": 5093,
+   "hash": "0dcfff37f127"
+  },
+  "zeyarat": {
+   "file": "sv-zeyarat.json",
+   "count": 957,
+   "hash": "8e8dae5d0c2b"
+  },
+  "other": {
+   "file": "sv-other.json",
+   "count": 103,
+   "hash": "564b81d19122"
+  },
+  "qesaed": {
+   "file": "sv-qesaed.json",
+   "count": 606,
+   "hash": "0de28b00a1ba"
+  },
+  "khotab": {
+   "file": "sv-khotab.json",
+   "count": 244,
+   "hash": "9e44f65edc83"
+  },
+  "kutub": {
+   "file": "sv-kutub.json",
+   "count": 406,
+   "hash": "49d5ac61c91b"
+  }
+ }
+}
