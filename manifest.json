@@ -1,0 +1,16 @@
+{
+ "updated": "2027-01-02T15:37:13.257Z",
+ "complete": true,
+ "sections": {
+  "other": {
+   "file": "sv-other.json",
+   "count": 254491,
+   "hash": "48430dfb8777"
+  },
+  "afrah": {
+   "file": "sv-afrah.json",
+   "count": 35,
+   "hash": "9bbcc4d17a4b"
+  }
+ }
+}
